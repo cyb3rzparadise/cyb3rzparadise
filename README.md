@@ -1,4 +1,4 @@
-<img width="2328" height="1708" alt="1000002248" src="https://github.com/user-attachments/assets/bb8738e8-4d3a-46e9-af77-048c5f3d062f" />
+<img width="2328" height="1708" alt="Untitled4_20260910150650" src="https://github.com/user-attachments/assets/90d0f35c-a542-4212-8f03-de24d32c4810" />
 
 
   <div align="center"> https://n4rrator.carrd.co/ 
