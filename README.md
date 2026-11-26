@@ -40,5 +40,8 @@
 <img width="234" height="45" alt="Screenshot 2026-08-30 191454" src="https://github.com/user-attachments/assets/b0800451-8c63-497c-8166-02102ebacf52" />
 
 
-
+</details>
+   <details><summary> <p align="center" > <td>$${\color{#000000}\verb| NOMINATIONS !! |}$$</td></summary>
+         @THE-TEMPIST  ,  @pt-awards
+      > Thank you for nominating me, I'm really grateful for #this!!
 
