@@ -42,6 +42,6 @@
 
 </details>
    <details><summary> <p align="center" > <td>$${\color{#000000}\verb| NOMINATIONS !! |}$$</td></summary>
-      [@THE-TEMPIST](https://github.com/THE-TEMPIST)  ,   [@pt-awards](https://github.com/pt-awards)
+              @THE-TEMPIST ,   @pt-awards
       > Thank you for nominating me, I'm really grateful for #this!!
 
